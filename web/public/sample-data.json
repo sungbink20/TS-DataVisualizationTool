@@ -1,0 +1,8 @@
+[
+  { "month": "Jan", "sales": 1200, "profit": 300 },
+  { "month": "Feb", "sales": 1350, "profit": 380 },
+  { "month": "Mar", "sales": 1420, "profit": 420 },
+  { "month": "Apr", "sales": 1280, "profit": 350 },
+  { "month": "May", "sales": 1500, "profit": 450 },
+  { "month": "Jun", "sales": 1650, "profit": 520 }
+]

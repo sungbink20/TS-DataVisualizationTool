@@ -1,0 +1,30 @@
+{
+  "name": "@types/chart-types",
+  "version": "1.0.0",
+  "description": "TypeScript type definitions for charting and data visualization",
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "demo": "tsx examples/demo.ts",
+    "serve": "npx http-server examples -p 8080 -o",
+    "view": "open examples/index.html",
+    "web": "cd web && npm run dev",
+    "web:build": "cd web && npm run build",
+    "type-check": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "keywords": [
+    "typescript",
+    "types",
+    "charts",
+    "data-visualization",
+    "d3",
+    "visx"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "tsx": "^4.7.0"
+  }
+}
